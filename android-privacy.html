@@ -51,7 +51,7 @@
     <p class="lede">Ultimate Player is a media player for content you already own — files on your
       network shares, local storage, and your own media servers. It is built to keep your data on
       your device.</p>
-    <p class="meta">Last updated: 15 October 2026</p>
+    <p class="meta">Last updated: 28 December 2026</p>
   </header>
 
   <div class="callout">
@@ -67,8 +67,9 @@
     permissions the App requests.</p>
 
   <h2>2. Information we collect</h2>
-  <p><strong>We do not collect any personal data.</strong> The App has no sign-in, no user profile,
-    and no server operated by the developer. There is no analytics, advertising, or telemetry in the
+  <p><strong>We do not collect any personal data.</strong> The App has no sign-in
+    and no server operated by the developer. The profiles you can make in it are only names, colours,
+    settings and playback positions kept on your device. There is no analytics, advertising, or telemetry in the
     App. We have no way to see how you use the App or what media you play.</p>
 
   <h2>3. Data stored on your device</h2>
@@ -98,7 +99,7 @@
   <h2>5. Third-party services</h2>
   <p>The App contacts a small number of outside services. None of them receives your name, your
     account, a device identifier, or the contents of your media — only the search terms needed to
-    answer the request.</p>
+    answer the request. As with any internet request, the service sees your device’s IP address.</p>
 
   <h3>Artwork, metadata and subtitles</h3>
   <table>
@@ -132,6 +133,15 @@
       <td>A title or IMDb id, plus the subtitle languages you chose</td>
       <td>Only when you search for subtitles in the player</td>
       <td><a href="https://www.opensubtitles.com/privacy" rel="noopener">opensubtitles.com</a></td>
+    </tr>
+    <tr>
+      <td>TheIntroDB and IntroDB</td>
+      <td>The title’s public catalogue number (its TMDB or IMDb id), its season and episode numbers, and
+        its length — to find where the intro and the credits are</td>
+      <td>When you play a title whose file or server doesn’t mark them. On unless you turn off
+        <em>Settings → Playback → Look Up Intros Online</em></td>
+      <td><a href="https://theintrodb.org" rel="noopener">theintrodb.org</a>,
+        <a href="https://introdb.app" rel="noopener">introdb.app</a></td>
     </tr>
   </table>
 
@@ -202,7 +212,7 @@
     leaves your device only in these cases:</p>
   <ul>
     <li>traffic between your device and the media servers <em>you</em> configure;</li>
-    <li>the title, IMDb id and language queries described in Section 5;</li>
+    <li>the title, catalogue number, episode, length and language queries described in Section 5;</li>
     <li>if you use it, passwordless sign-in with Plex, which contacts plex.tv on your behalf;</li>
     <li>a DNS lookup sent to Cloudflare when your own network cannot resolve a hostname;</li>
     <li>if you use the Cast menu, the anonymous casting data the Google Cast SDK sends to Google
